@@ -1,17 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { DynamicSectionFormPageComponent } from './dynamic-section-form-page';
+import { DynamicSectionFormPage } from './dynamic-section-form-page';
 
 describe('DynamicSectionFormPage', () => {
-  let component: DynamicSectionFormPageComponent;
-  let fixture: ComponentFixture<DynamicSectionFormPageComponent>;
+  let component: DynamicSectionFormPage;
+  let fixture: ComponentFixture<DynamicSectionFormPage>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [DynamicSectionFormPageComponent],
-    }).compileComponents();
+      imports: [DynamicSectionFormPage]
+    })
+    .compileComponents();
 
-    fixture = TestBed.createComponent(DynamicSectionFormPageComponent);
+    fixture = TestBed.createComponent(DynamicSectionFormPage);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
